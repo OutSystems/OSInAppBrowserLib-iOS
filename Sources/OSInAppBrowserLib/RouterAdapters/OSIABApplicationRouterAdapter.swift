@@ -8,7 +8,6 @@ public class OSIABApplicationRouterAdapter: OSIABRouter {
     public init() {}
     
     public func handleOpen(_ url: URL, _ completionHandler: @escaping (ReturnType) -> Void) {
-        guard UIApplication.shared.canOpenURL(url) else { return completionHandler(false) }
         UIApplication.shared.open(url, completionHandler: completionHandler)
     }
 }
